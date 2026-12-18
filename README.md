@@ -36,7 +36,7 @@ iBeta Level 2 Dataset contains **54,680 videos** of **101 people**: genuine reco
 | 10 | Cloth mask on a person | 9,090 |
 
 ## Dataset statistics
-![](STATS_IMAGE_URL)
+![](iBeta_Level_2_Dataset_statistics.png)
 
 | | |
 |---|---|
@@ -68,7 +68,6 @@ iBeta Level 2 Dataset contains **54,680 videos** of **101 people**: genuine reco
 | Phone Model | Recording device |
 | Resolution | Video resolution |
 
-The preview file `MetaData_for_samples.xlsx` has no gender, age and ethnicity columns, names the View column Angle and adds Source and Path.
 
 ## Data collection
 Recorded by the UniData team in a rented studio.
