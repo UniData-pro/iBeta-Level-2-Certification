@@ -3,7 +3,7 @@
 iBeta Level 2 Dataset contains **54,680 videos** of **101 people**: genuine recordings and **9 presentation attack scenarios** with 2D printed masks, cloth masks, latex and silicone masks. It is built for **presentation attack detection (PAD)** and **liveness detection** testing to **iBeta Level 2 (ISO/IEC 30107-3)** requirements. – **[Get the full dataset](https://unidata.pro/datasets/ibeta-level-2-video-attacks/?utm_source=github&utm_medium=referral&utm_campaign=ibeta-level-2)**
 
 ## Example of videos in the dataset
-![](COLLAGE_IMAGE_URL)
+![](iBeta_Level_2_Dataset_collage_main.jpg)
 
 ## Dataset at a glance
 | | |
